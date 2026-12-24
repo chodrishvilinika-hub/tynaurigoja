@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tynaurigoja.com — კატები</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #263238;
+      background: linear-gradient(135deg, #fff7ed, #fce7f3);
+      min-height: 100vh;
+    }
+    header {
+      text-align: center;
+      padding: 48px 20px 28px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      color: #8b3a62;
+    }
+    header p { margin: 0; font-size: 1.1rem; color: #66515d; }
+    main {
+      width: min(1000px, 92%);
+      margin: 20px auto 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .cat-card {
+      overflow: hidden;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(80, 40, 60, .12);
+    }
+    .cat-card img {
+      display: block;
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+    .cat-card h2 {
+      margin: 18px 20px 8px;
+      color: #8b3a62;
+    }
+    .cat-card p {
+      margin: 0 20px 22px;
+      color: #66515d;
+      line-height: 1.5;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #806b77;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>კატების პატარა სამყარო 🐾</h1>
+    <p>კეთილი იყოს შენი მობრძანება ჩვენს ვებსაიტზე!</p>
+  </header>
+
+  <main>
+    <section class="cat-card">
+      <img
+        src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=1000&q=85"
+        alt="ლამაზი კატა"
+      >
+      <h2>მეგობრული კატა</h2>
+      <p>კატები ცნობისმოყვარე, ჭკვიანი და ძალიან საყვარელი მეგობრები არიან.</p>
+    </section>
+
+    <section class="cat-card">
+      <img
+        src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=1000&q=85"
+        alt="კნუტი"
+      >
+      <h2>პატარა კნუტი</h2>
+      <p>პატარა კნუტებს თამაში, ძილი და ახალი ადგილების აღმოჩენა უყვართ.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 tynaurigoja.com</footer>
+</body>
+</html>
